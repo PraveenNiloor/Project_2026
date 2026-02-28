@@ -1,0 +1,42 @@
+
+    <div class="card-header-lg bg-warning" style="height: 70px;">
+      <div class="row mt-1">
+        <div class="col-6 mt-1">
+          <h2>Employee Information</h2>
+        </div>
+        <div class="col-6 mt-3 text-end m-auto">
+          <button class="btn btn-success mx-3" (click)="navigateToEmp()">Employee Page</button>
+        </div>
+      </div>
+    </div>
+<table>
+  <thead>
+    <tr>
+      <th>Sl No</th>
+      <th>Full Name</th>
+      <!-- <th>Email Id</th> -->
+      <th>Mobile</th>
+      <th>Linkedin URL</th>
+      <th>Department Name</th>
+      <th>Company Name</th>
+      <th>City</th>
+      <th>Gender</th>
+      <th>Working</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let student of StudentsDetailscollection;let i = index;">
+      <td>{{ i+1 }}</td> 
+      <td>{{ student.name }}</td>
+      <!-- <td>{{ student.emailid }}</td> -->
+      <td>{{ student.mobileNo }}</td>
+      <td>{{ student.linkedinprofileurl }}</td>
+      <td>{{ student.deptName }}</td>
+      <td>{{ student.collegeName }}</td>
+      <td>{{ student.city }}</td>
+      <td>{{ student.gender }}</td>
+      <td>{{ student.isWorking }}</td>
+    </tr>
+  </tbody>
+</table>
+

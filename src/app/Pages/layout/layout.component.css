@@ -1,0 +1,9 @@
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: lab(75.06% -9.65 76.55);
+}

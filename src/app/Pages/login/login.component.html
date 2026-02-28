@@ -1,0 +1,43 @@
+<!-- <body>
+    <div class="wrapper">
+<form [formGroup]="loginForm">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" class="formControl" formControlName="username" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password"  class="formControl" formControlName="password" required>
+            </div>
+            <button (click)="onLogin()">Login</button>
+        </form>
+       <form [formGroup]="loginForm">
+                <h2>Login Page</h2>
+                <div class="input-field">
+                    <input type="text" id="username" class="formControl" formControlName="username" required>
+                    <label>Enter your email</label>
+                  </div>
+                <div class="input-field">
+                  <input type="password" id="password"  class="formControl" formControlName="password"  required>
+                  <label>Enter your password</label>
+                </div>
+                <button type="button" (click)="onLogin()" class="submit-btn">Log In</button>
+              </form>
+    </div>
+  </body>     -->
+
+<div class="body">
+  <form [formGroup]="loginForm">
+    <h1>Login Page</h1>
+    <div class="input-box">Username
+      <input type="text" id="username" class="formControl" formControlName="username" required>
+    </div>
+    <div class="input-box">Password
+      <input type="password" id="password" class="formControl" formControlName="password" required>
+    </div>
+    <div>
+    <button type="button" (click)="onLogin()" class="btn btn-success">Login</button>
+    </div>
+  </form>
+</div>
+<router-outlet></router-outlet>
